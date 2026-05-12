@@ -1,0 +1,67 @@
+ .card{
+  width:300px;
+  border:10px solid orange;
+  border-radius:20px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items:center;
+  padding:20px;
+
+}
+
+
+.button{
+  background-color: green;
+  color:white;
+  padding:10px 20px;
+  border-radius:10px;
+}
+
+p{
+  text-align:center;
+}
+
+
+.hi{
+  display:flex;
+  justify-content: center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+
+/* .card:nth-child(1){
+  border:10px solid red;
+}
+
+/* i have used dynamic color representing for this
+ .card:nth-child(1)>.btn{
+  background-color: red;
+} */
+
+/* .card:nth-child(2){
+  border:10px solid blue;
+}
+.card:nth-child(2)>.btn{
+  background-color: blue;
+} 
+
+.card:nth-child(3){
+  border:10px solid yellow;
+}
+
+.card:nth-child(3)>.btn{
+  background-color: yellow;
+}  */ 
+
+
+
+
+.img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  
+
+} 
